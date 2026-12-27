@@ -1,0 +1,92 @@
+[
+  {
+    "id": "article-builder",
+    "name": "Article Builder",
+    "description": "લેખ તૈયાર કરો",
+    "category": "લેખન",
+    "icon": "📝",
+    "path": "article-builder/",
+    "open": "embed"
+  },
+  {
+    "id": "bill-generator",
+    "name": "Bill Generator",
+    "description": "બિલ બનાવો અને હિસાબ રાખો",
+    "category": "બિલિંગ",
+    "icon": "🧾",
+    "path": "bill-generator/",
+    "open": "direct"
+  },
+  {
+    "id": "marks-calculator",
+    "name": "Marks Calculator",
+    "description": "ગુણ અને ટકા ગણો",
+    "category": "ગણતરી",
+    "icon": "🧮",
+    "path": "marks-calculator/",
+    "open": "embed"
+  },
+  {
+    "id": "percentage-calculator",
+    "name": "Percentage Calculator",
+    "description": "ટકાવારી ગણો",
+    "category": "ગણતરી",
+    "icon": "➗",
+    "path": "percentage-calculator/",
+    "open": "embed"
+  },
+  {
+    "id": "document-album",
+    "name": "Document Album",
+    "description": "A4 પર ડોક્યુમેન્ટ ગોઠવો",
+    "category": "ID અને ડોક્યુમેન્ટ",
+    "icon": "🗂️",
+    "path": "document-album/",
+    "open": "direct"
+  },
+  {
+    "id": "epfo-card",
+    "name": "EPFO Card",
+    "description": "EPFO માહિતી કાર્ડ બનાવો",
+    "category": "ID અને ડોક્યુમેન્ટ",
+    "icon": "💳",
+    "path": "epfo-card/",
+    "open": "direct"
+  },
+  {
+    "id": "id-card-studio",
+    "name": "ID Card Studio",
+    "description": "ID કાર્ડ crop કરીને print કરો",
+    "category": "ID અને ડોક્યુમેન્ટ",
+    "icon": "🪪",
+    "path": "id-card-studio/",
+    "open": "direct"
+  },
+  {
+    "id": "typing-test",
+    "name": "Typing Test",
+    "description": "ટાઇપિંગની પ્રેક્ટિસ કરો",
+    "category": "અભ્યાસ",
+    "icon": "⌨️",
+    "path": "typing-test/",
+    "open": "embed"
+  },
+  {
+    "id": "ccc-test",
+    "name": "CCC+ 30 દિવસ Test",
+    "description": "CCC પરીક્ષાની પ્રેક્ટિસ",
+    "category": "અભ્યાસ",
+    "icon": "🎓",
+    "path": "ccc-test/",
+    "open": "embed"
+  },
+  {
+    "id": "resume-studio",
+    "name": "Resume Studio",
+    "description": "Resume બનાવો",
+    "category": "Resume",
+    "icon": "📄",
+    "path": "resume-studio/",
+    "open": "direct"
+  }
+]
